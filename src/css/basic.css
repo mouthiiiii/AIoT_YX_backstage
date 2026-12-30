@@ -1,0 +1,169 @@
+/* 常用的css設定 */
+
+hr {
+  width: 100%;
+  margin-top: 0px;
+  opacity: 1;
+  height: 0;
+  border: 0;
+  border-bottom: 1px solid #c4c4c4;
+}
+
+/* 分頁最外層 */
+.container {
+  max-width: 1700px;
+  padding: 48px 72px 40px 48px;
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+/* 分頁名稱 */
+.path-title {
+  color: #575757;
+  font-weight: 600;
+  font-size: 22px;
+}
+
+.dash-board {
+  box-shadow: 0px 0px 5px 3px #0000000d;
+  border-radius: 15px;
+  padding: 20px;
+}
+
+.dash-board-title {
+  color: #71afb6;
+  font-size: 18px;
+  font-weight: 500;
+  text-align: left;
+}
+
+/* 搜尋按鈕 start */
+.search-input {
+  border: 1px solid #c4c4c4;
+  width: 250px;
+  height: 40px;
+  padding-left: 51px;
+  border-radius: 10px;
+  font-size: 18px;
+}
+.search-input:focus {
+  border: 1px solid black;
+}
+/* 搜尋按鈕 end */
+
+h5 {
+  font-size: 18px;
+}
+
+/* tooltip提示訊息對話框 */
+.tooltip-msg {
+  background-color: rgba(87, 87, 87, 0.7);
+  border: 1px solid #888888;
+  border-radius: 5px;
+  color: white;
+  font-size: 12px;
+  padding: 2px 7px;
+  max-width: 360px;
+  white-space: pre;
+}
+
+/* 客製化滾動軸 start */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #eeeeee;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c4c4c4;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgb(126, 125, 125);
+}
+
+/* 客製化滾動軸 end */
+
+section {
+  padding-right: 30px;
+  padding-left: 30px;
+  padding-top: 48px;
+  height: 980px;
+  overflow: auto;
+}
+.subject {
+  font-family: Noto Sans TC;
+  font-weight: 700;
+  font-size: 22px;
+  color: #575757;
+  text-align: start;
+  margin-left: 30px;
+}
+.card {
+  width: calc(100% - 60px);
+  border-radius: 15px;
+  box-shadow: 0px 0px 5px 5px #0000000d;
+  box-sizing: border-box;
+  margin-top: 25px;
+  margin-left: 30px;
+  margin-right: 30px;
+}
+.card-wrapper {
+  padding: 20px;
+  border-bottom: 1px solid #c4c4c4;
+  text-align: start;
+
+}
+.card-wrapper:last-of-type {
+  border-bottom: none;
+}
+
+.btn-light {
+  height: 40px;
+  border-radius: 10px;
+  background-color: #EAF3F4;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  font-size: 18px;
+  color: #71AFB6;
+}
+.btn-light img {
+  margin-right: 8px;
+}
+.btn-mix {
+  /* 儲存按鈕 */
+  height: 40px;
+  border-radius: 10px;
+  background: linear-gradient(to right, #b5dce0 0, #71afb6 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  font-size: 18px;
+  color: #ffffff;
+}
+.btn-mix img {
+  margin-right: 8px;
+}
+.btn-dark {
+  height: 40px;
+  border-radius: 10px;
+  background-color:#71afb6;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  font-size: 18px;
+  color: #ffffff;
+}
+.btn-dark img {
+  margin-right: 8px;
+}

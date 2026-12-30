@@ -1,0 +1,45 @@
+.animation-loading-min {
+  // 旋轉 loading
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  border: 3px solid #ffffff;
+  border-right: 3px solid transparent;
+  animation: rotate 1s linear infinite;
+}
+.animation-loading-min-cyan {
+  // 旋轉 loading
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  border: 3px solid #71AFB6;
+  border-right: 3px solid transparent;
+  animation: rotate 1s linear infinite;
+}
+
+.animation-loading-normal {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 5px solid #ffffff;
+  border-right: 5px solid transparent;
+  animation: rotate 1s linear infinite;
+}
+
+.animation-loading-cyan {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 5px solid #71AFB6;
+  border-right: 5px solid transparent;
+  animation: rotate 1s linear infinite;
+}
+@keyframes rotate {
+  0% {
+    rotate: 0;
+  }
+  100% {
+    rotate: 360deg;
+  }
+}
+

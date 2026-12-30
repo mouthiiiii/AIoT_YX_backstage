@@ -1,0 +1,124 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: "GenSenRounded";
+  src: url("./assets/font-style/GenSenRounded-R.ttc") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+}
+:root {
+  font-family: "Noto Sans TC", sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  /* 這個系統只有淺色設計：固定用淺色，避免系統深色模式時文字和輸入框顏色跑掉 */
+  color-scheme: light;
+  color: #213547;
+  background-color: #ffffff;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  font-weight: 500;
+  color: #646cff;
+  text-decoration: inherit;
+}
+
+input {
+  outline: none;
+}
+
+textarea {
+  outline: none;
+}
+
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* 隱藏Firefox的加減按鈕 */
+input[type="number"] {
+  -moz-appearance: textfield;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  /* min-width: 320px; */
+  min-height: 100vh;
+}
+
+#app {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  text-align: center;
+}
+
+img {
+  user-select: none;
+}
+
+.p-dialog {
+  width: 400px;
+  border-radius: 10px;
+}
+
+.p-dialog-header {
+  padding: 0;
+  background: linear-gradient(to right, #b5dce0 0, #71afb6 100%);
+  height: 30px;
+  border-radius: 10px 10px 0 0;
+}
+
+.p-dialog-content {
+  display: flex;
+  align-items: center;
+  padding: 20px;
+  font-weight: 400;
+  font-size: 18px;
+  color: #575757;
+}
+
+.p-dialog-footer {
+  padding: 20px;
+  height: 80px;
+  border-radius: 0 0 10px 10px;
+}
+
+.p-confirm-dialog-reject {
+  width: 96px;
+  height: 40px;
+  padding-top: 7px;
+  padding-bottom: 7px;
+  padding-left: 30px;
+  padding-right: 30px;
+  background-color: #EAF3F4;
+
+  font-weight: 400;
+  font-size: 18px;
+  color: #71AFB6;
+}
+
+.p-confirm-dialog-accept {
+  width: 96px;
+  height: 40px;
+  padding-top: 7px;
+  padding-bottom: 7px;
+  padding-left: 30px;
+  padding-right: 30px;
+  background: linear-gradient(to right, #b5dce0 0, #71afb6 100%);
+
+  font-weight: 400;
+  font-size: 18px;
+  color: #FFFFFF;
+}

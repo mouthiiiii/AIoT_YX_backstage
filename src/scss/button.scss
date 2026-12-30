@@ -1,0 +1,108 @@
+
+
+  //深綠色漸層背景的按鈕
+  .btn-basic {
+    background: linear-gradient(270deg, #71afb6 0%, #b5dce0 100%);
+    padding: 7px 30px;
+    border-radius: 8px;
+    color: white;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .button-basic:hover {
+    background: linear-gradient(90deg, #94c8ce 0%, #4c8e95 100%);
+  }
+    //深綠色漸層背景的按鈕 被鎖住時
+.btn-basic-lock {
+    min-width: 96px;
+    height: 40px;
+    border-radius: 10px;
+    border: none;
+    padding-left: 30px;
+    padding-right: 30px;
+    background: linear-gradient(90deg, #daedf0 0%, #b8d7da 100%);
+    font-family: "Noto Sans TC";
+    font-weight: 400;
+    font-size: 18px;
+    color: #e7f3f4;
+    cursor: not-allowed !important;
+    white-space: nowrap;
+    word-wrap: nowrap;
+    img{
+        opacity: 0.4; //讓icon半透明
+    }
+  }
+   //淺綠色背景的按鈕
+  .btn-basic-light {
+    background-color: #eaf3f4;
+    padding: 7px 30px;
+    border-radius: 8px;
+    color: #71afb6;
+    text-align: center;
+    display: flex;
+    align-items: center;
+  }
+  .btn-basic-light:hover {
+    background: #d5e4e5;
+  }
+    //淺綠色背景的按鈕 被鎖住時
+  .btn-basic-light-lock {
+    min-width: 96px;
+    height: 40px;
+    border-radius: 10px;
+    border: none;
+    padding-left: 30px;
+    padding-right: 30px;
+    font-family: "Noto Sans TC";
+    font-weight: 400;
+    font-size: 18px;
+    color: #b3d4d8;
+    background: #f5f9fa;
+    white-space: nowrap;
+    word-wrap: nowrap;
+    cursor: not-allowed !important;
+    img{
+        opacity: 0.4; //讓icon半透明
+    }
+  }
+  .btn-basic-light-loc::before{
+    opacity: 0.4;
+  }
+  .btn-basic-light-lock:hover {
+    background: #f5f9fa;
+  }
+   //深綠色背景的按鈕
+  .btn-basic-dark {
+    background-color: #71afb6;
+    padding: 7px 30px;
+    border-radius: 8px;
+    color: white;
+    text-align: center;
+    display: flex;
+    align-items: center;
+  }
+ 
+
+//   多個按鈕切換 start
+  .wrapper-button {
+    background-color: #eaf3f4;
+    display: flex;
+    border-radius: 8px;
+    .btn {
+      background-color: #eaf3f4;
+      padding: 7px 30px;
+      border-radius: 8px;
+      color: #575757;
+      text-align: center;
+    }
+    .btn-active {
+      background-color: #71afb6;
+      padding: 7px 30px;
+      border-radius: 8px;
+      color: white;
+      text-align: center;
+    }
+  }
+  //   多個按鈕切換 end

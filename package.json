@@ -1,0 +1,43 @@
+{
+  "name": "mall-kiosk-backstage",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "dev:demo": "vite --mode demo",
+    "build:demo": "vite build --mode demo --base ./"
+  },
+  "dependencies": {
+    "@popperjs/core": "^2.11.8",
+    "@vuepic/vue-datepicker": "^9.0.0",
+    "@vueuse/core": "^10.11.0",
+    "apexcharts": "^3.49.1",
+    "axios": "^1.7.2",
+    "moment": "^2.30.1",
+    "pinia": "^2.1.7",
+    "pinia-plugin-persistedstate": "^3.2.0",
+    "primeicons": "^6.0.1",
+    "primevue": "^3.45.0",
+    "qrcode.vue": "^3.4.1",
+    "swiper": "^11.1.4",
+    "v-calendar": "^3.1.2",
+    "vite-plugin-mkcert": "^1.17.6",
+    "vue": "^3.4.21",
+    "vue-apexcharts": "^1.6.2",
+    "vue-router": "^4.3.2",
+    "vue3-apexcharts": "^1.5.3",
+    "vuedraggable": "^4.1.0",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^4.6.2",
+    "autoprefixer": "^10.4.19",
+    "postcss": "^8.4.38",
+    "sass": "^1.69.7",
+    "tailwindcss": "^3.4.4",
+    "vite": "^5.2.0"
+  }
+}

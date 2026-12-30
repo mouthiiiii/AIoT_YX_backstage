@@ -1,0 +1,51 @@
+/* 共用的分頁設定 */
+.p-paginator {
+  position: relative;
+  margin-bottom: 25px;
+
+  .p-paginator-element {
+    height: 40px;
+    background-color: #eaf3f4;
+    width: 40px;
+    color: #71717a;
+  }
+  .p-paginator-pages .p-paginator-page {
+    height: 40px;
+  }
+  .p-paginator-page {
+    border-right: 1px solid #d4d4d8;
+  }
+  //   前一頁
+  .p-paginator-prev {
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+    border-right: none;
+    border-right: 1px solid #d4d4d8;
+  }
+  .p-paginator-next {
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+    border-left: none;
+  }
+  .p-paginator-current {
+    position: absolute;
+    top: 45px;
+    font-size: 14px;
+    right: 5px;
+    color: #8a8a8a;
+    white-space: nowrap;
+  }
+  .p-highlight {
+    background-color: #71afb6;
+    border-color: #71afb6;
+    color: #fff;
+  }
+  /* 到達第一頁的按鈕 */
+  .p-paginator-first {
+    border-radius: 10px 0 0 10px;
+  }
+  /* 到達最末頁的按鈕 */
+  .p-paginator-last {
+    border-radius: 0 10px 10px 0;
+  }
+}
